@@ -1,0 +1,42 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+htmlcov/
+
+# Corpora, model weights, features, and generated experiment outputs
+/data/
+/val_data/
+/whisper_models/
+/runs/
+/logs/
+/revision_experiments/
+/revision_outputs/
+/outputs/
+*.pth
+*.pt
+*.ckpt
+*.npy
+*.npz
+*.joblib
+*.wav
+*.flac
+*.mp3
+*.zip
+*.rar
+bcnn_run_history*.csv
+
+# Local settings and unpublished materials
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.docx
+*.log

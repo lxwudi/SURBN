@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the SURBN paper when using this code."
+type: software
+title: "SURBN: A Simplicity-Oriented Uncertainty-Aware Bayesian Neural Network for Reliable Speech Emotion Recognition"
+authors:
+  - family-names: Fu
+    given-names: Lingxiao
+  - family-names: Zhang
+    given-names: Huiyun
+  - family-names: Tang
+    given-names: Gaigai
+repository-code: "https://github.com/lxwudi/SURBN"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Simplicity-Oriented Uncertainty-Aware Bayesian Neural Network for Reliable Speech Emotion Recognition"
+  authors:
+    - family-names: Fu
+      given-names: Lingxiao
+    - family-names: Zhang
+      given-names: Huiyun
+    - family-names: Tang
+      given-names: Gaigai
+  journal: "Knowledge-Based Systems"
+  year: 2026
+  volume: 352
+  start: 117020
+  doi: "10.1016/j.knosys.2026.117020"
+  url: "https://doi.org/10.1016/j.knosys.2026.117020"

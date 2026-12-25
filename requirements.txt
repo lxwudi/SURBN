@@ -1,0 +1,10 @@
+torch>=2.0
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+scipy>=1.11
+librosa>=0.11
+audiomentations>=0.37
+openai-whisper>=20231117
+joblib>=1.2
